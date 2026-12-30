@@ -1,9 +1,9 @@
 # Dynamic Array Implementation in Java
 
-## 📌 Overview
+## Overview
 This project implements a Dynamic Array in Java using a menu-driven program. It supports insertion, deletion, and displaying elements.
 
-## ⚙️ Code Explanation
+## Code Explanation
 
 - **DynamicArray Class:** Manages the array and its operations.
 - **Constructor:** Initializes the array with an initial capacity of 16.
@@ -14,7 +14,8 @@ This project implements a Dynamic Array in Java using a menu-driven program. It 
 - **deleteAtpos():** Deletes an element at a specified position by shifting elements to the left.
 - **Main Method:** Provides a menu-driven interface using Scanner and switch-case.
 
-## 🚀 Operations
+## Operations
+
 1. Insert at End
 2. Display Array
 3. Insert at Specific Position
@@ -23,7 +24,7 @@ This project implements a Dynamic Array in Java using a menu-driven program. It 
 
 **Note:** Array indexing starts from 0.
 
-## ⏱️ Time Complexity
+## Time Complexity
 
 | Operation | Complexity |
 |---|---|
@@ -33,12 +34,14 @@ This project implements a Dynamic Array in Java using a menu-driven program. It 
 | Delete at Position | O(n) |
 | Expand Array | O(n) |
 
-## 🛠️ Technologies
+## Technologies Used
+
 - Java
 - Scanner
 - Arrays
 
-## 👨‍💻 Author
+## Author
+
 **Kesavan V**
 
 B.Tech – Artificial Intelligence and Data Science
