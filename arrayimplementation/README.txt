@@ -1,6 +1,7 @@
 # Dynamic Array Implementation in Java
 
 ## Overview
+
 This project implements a Dynamic Array in Java using a menu-driven program. It supports insertion, deletion, and displaying elements.
 
 ## Code Explanation
@@ -20,14 +21,14 @@ This project implements a Dynamic Array in Java using a menu-driven program. It 
 2. Display Array
 3. Insert at Specific Position
 4. Delete at Specific Position
-5. Exit
+5. Exit  
 
 **Note:** Array indexing starts from 0.
 
 ## Time Complexity
 
 | Operation | Complexity |
-|---|---|
+| :--- | :--- |
 | Insert at End | O(1) Amortized |
 | Display | O(n) |
 | Insert at Position | O(n) |
